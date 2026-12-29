@@ -1,6 +1,5 @@
 #include "SCUS_942.21.h"
 #include "BATTLE.c"
-#include "BATTLE.h"
 
 uchar[6244] SMALL_strings8;
 uchar[1410] SMALL_strings6;
